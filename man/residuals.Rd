@@ -3,6 +3,7 @@
 \name{residuals.data.frame}
 \alias{residuals.data.frame}
 \alias{residuals.matrix}
+\alias{residuals.list}
 \alias{residuals.forecastmodel_fit}
 \title{Calculate the residuals given a forecast matrix and the observations.}
 \usage{
@@ -10,17 +11,20 @@
 
 \method{residuals}{matrix}(object, y, ...)
 
+\method{residuals}{list}(object, y, ...)
+
 \method{residuals}{forecastmodel_fit}(object, ...)
 }
 \arguments{
-\item{object}{The value from a fit a forecastmodel (currently \code{\link{lm_fit}} or \code{\link{rls_fit}}.}
+\item{object}{The forecast matrix (a data.frame with kxx as column names, Yhat in returned fits).}
 
 \item{y}{The observations vector.}
 
 \item{...}{Not used.}
 }
 \value{
-A data.frame with the residuals for each horizon.
+If object is a matrix or data.frame: a data.frame with the residuals for each horizon.
+If object is a list: A list with residuals from each element.
 }
 \description{
 Calculate the residuals given a forecast matrix and the observations.
@@ -31,6 +35,7 @@ Simply give the forecast matrix and the observations to get the residuals for ea
 The residuals returned are synced with the observations (i.e. k0) and the columns are names "hxx" (not kxx) to indicate this and will not be lagged in \code{\link{plot_ts}()}.
 }
 \examples{
+# ?? list example
 # Just a vector to be forecasted
 n <- 100
 D <- data.list()

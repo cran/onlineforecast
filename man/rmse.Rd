@@ -39,5 +39,5 @@ apply(Resid, 2, rmse)
 
 }
 \seealso{
-\code{\link{score}()} for calculation of a score for the k'th horizon, and \code{\link{score_fit}()} which takes a forecastmodel fit and returns score taking scoreperiod etc. into account.
+\code{\link{score}()} for calculation of a score for the k'th horizon
 }

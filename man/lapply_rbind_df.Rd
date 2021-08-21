@@ -4,12 +4,14 @@
 \alias{lapply_rbind_df}
 \title{Helper which does lapply, rbind and then as.data.frame}
 \usage{
-lapply_rbind_df(X, FUN)
+lapply_rbind_df(X, FUN, ...)
 }
 \arguments{
 \item{X}{object to apply on}
 
 \item{FUN}{function to apply}
+
+\item{...}{passed on to lapply}
 }
 \description{
 Helper which does lapply, rbind and then as.data.frame

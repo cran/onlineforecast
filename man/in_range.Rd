@@ -51,5 +51,9 @@ D$scoreperiod
 # since it's covering to "2010-12-25 23:00:00" to "2010-12-26 00:00:00"
 D$t[in_range("2010-12-26", D$t, "2010-12-27")]
 
+# When characters are given, then they are translated to the time zone of the time vector
+D <- subset(Dbuilding, c("2010-12-15", "2010-12-16"))
+D$t <- ct(D$t, tz="CET")
+D$t[in_range("2010-12-15 02:00", D$t, "2010-12-15 05:00")]
 
 }

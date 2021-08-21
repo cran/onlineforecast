@@ -19,6 +19,7 @@ plot_ts(
   mains = "",
   mainouter = "",
   legendtexts = NA,
+  colormaps = NA,
   xat = NA,
   usely = FALSE,
   plotit = TRUE,
@@ -36,6 +37,7 @@ plot_ts(
   mains = "",
   mainouter = "",
   legendtexts = NA,
+  colormaps = NA,
   xat = NA,
   usely = FALSE,
   plotit = TRUE,
@@ -54,6 +56,7 @@ plot_ts(
   mains = NA,
   mainouter = "",
   legendtexts = NA,
+  colormaps = NA,
   xat = NA,
   usely = FALSE,
   plotit = TRUE,
@@ -72,6 +75,7 @@ plot_ts(
   mains = NA,
   mainouter = "",
   legendtexts = NA,
+  colormaps = NA,
   xat = NA,
   usely = FALSE,
   plotit = TRUE,
@@ -91,6 +95,7 @@ plot_ts(
   mains = "",
   mainouter = "",
   legendtexts = NA,
+  colormaps = NA,
   xat = NA,
   usely = FALSE,
   plotit = TRUE,
@@ -109,6 +114,7 @@ plotly_ts(
   mains = "",
   mainouter = "",
   legendtexts = NA,
+  colormaps = NA,
   xat = NA,
   usely = FALSE,
   p = NA,
@@ -133,6 +139,8 @@ plotly_ts(
 \item{mainouter}{A character with the main at the top of the plot (can also be added afterwards with \code{title(main, outer=TRUE)}).}
 
 \item{legendtexts}{A list with the legend texts for each plot (replaces the names of the variables).}
+
+\item{colormaps}{A list of colormaps, which will be used in each plot.}
 
 \item{xat}{POSIXt specifying where the ticks on x-axis should be put.}
 

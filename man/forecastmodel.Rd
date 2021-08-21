@@ -48,6 +48,8 @@ See the vignette ??(ref to online vignette, not yet available) and note that \co
 
     - kseq = NA: The horizons to fit for.
 
+    - kseqopt = NA: The horizons to fit for when optimizing.
+
     - p = NA: The (transformation stage) parameters used for the fit.
 
     - Lfits = list(): The regression fits, one for each k in kseq (simply a list with the latest fit).
@@ -91,7 +93,7 @@ Get the transformation parameter bounds, used by optimization functions e.g. \co
 
 \section{\code{$insert_prm(prm)}}{
 
-Insert the transformation parameters prm in the input expressions and regression expressions, and keep them (simply string manipulation).
+Insert the transformation parameters prm in the input expressions and regression expressions, and keep them in $prm (simply string manipulation).
 }
 
 \section{\code{$transform_data(data)}}{

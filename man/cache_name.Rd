@@ -48,16 +48,17 @@ fun <- function(x, y){
 # In real use this should not be temporary! (changes between R sessions with tempdir())
 cachedir <- tempdir()
 
+# Uncomment to run:
 # First time it takes at least 1 sec.
-fun(x=2,y=2)
+#fun(x=2,y=2)
 # Second time it loads the cache and is much faster
-fun(x=2,y=2)
+#fun(x=2,y=2)
 # Try changing the arguments (x,y) and run again
 
 # See the cache file(s)
-dir(cachedir)
+#dir(cachedir)
 # Delete the cache folder
-unlink(cachedir, recursive=TRUE)
+#unlink(cachedir, recursive=TRUE)
 
 # Demonstrate how cache_name() is functioning
 # Cache using the all objects given in the function calling, i.e. both x and y

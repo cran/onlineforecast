@@ -7,8 +7,10 @@
 rls_optim(
   model,
   data,
+  kseq = NA,
   scorefun = rmse,
   cachedir = "",
+  cachererun = FALSE,
   printout = TRUE,
   method = "L-BFGS-B",
   ...
@@ -17,11 +19,15 @@ rls_optim(
 \arguments{
 \item{model}{The onlineforecast model, including inputs, output, kseq, p}
 
-\item{data}{The data.list including the variables used in the model.}
+\item{data}{The data.list which holds the data on which the model is fitted.}
+
+\item{kseq}{The horizons to fit for (if not set, then model$kseq is used)}
 
 \item{scorefun}{The function to be score used for calculating the score to be optimized.}
 
 \item{cachedir}{A character specifying the path (and prefix) of the cache file name. If set to \code{""}, then no cache will be loaded or written. See \url{https://onlineforecasting.org/vignettes/nice-tricks.html} for examples.}
+
+\item{cachererun}{A logical controlling whether to run the optimization even if the cache exists.}
 
 \item{printout}{A logical determining if the score function is printed out in each iteration of the optimization.}
 
@@ -43,7 +49,7 @@ One smart trick, is to cache the optimization results. Caching can be done by pr
 \code{cachedir} argument (relative to the current working directory).
 E.g. \code{rls_optim(model, D, cachedir="cache")} will write a file in the folder 'cache', such that
 next time the same call is carried out, then the file is read instead of running the optimization again.
-See the example in url{https://onlineforecasting.org/vignettes/nice-tricks.html}.
+See the example in \url{https://onlineforecasting.org/vignettes/nice-tricks.html}.
 }
 \examples{
 

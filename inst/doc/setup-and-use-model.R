@@ -33,7 +33,7 @@ model$add_regprm("rls_prm(lambda=0.9)")
 # Optimization bounds for parameters
 model$add_prmbounds(lambda = c(0.9, 0.99, 0.9999))
 # Set the horizons for which the model will be fitted
-model$kseq <- c(3,18)
+model$kseq <- 1:36
 
 
 ## -----------------------------------------------------------------------------
@@ -68,12 +68,12 @@ model$add_prmbounds(lambda = c(0.9, 0.99, 0.9999))
 
 ## -----------------------------------------------------------------------------
 # Set the horizons for which the model will be fitted
-model$kseq <- c(3,18)
+model$kseq <- 1:36
 
 
 ## ---- output.lines=15---------------------------------------------------------
 # Call the optim() wrapper
-model$prm <- rls_optim(model, D)$par
+rls_optim(model, D, kseq = c(3,18))
 
 
 ## -----------------------------------------------------------------------------
@@ -82,8 +82,6 @@ model$prm
 
 
 ## -----------------------------------------------------------------------------
-# Set to fit for all horizons
-model$kseq <- 1:36
 # Fit for all on entire period in D
 fit1 <- rls_fit(model$prm, model, D)
 
@@ -147,7 +145,7 @@ model <- forecastmodel$new()
 model$output = "heatload"
 model$add_inputs(Ta = "lp(Ta, a1=0.9)",
                  mu = "one()")
-model$add_regprm("rls_prm(lambda=0.9)")
+model$add_regprm("rls_prm(lambda=0.99)")
 model$add_prmbounds(Ta__a1 = c(0.5, 0.9, 0.9999),
                     lambda = c(0.9, 0.99, 0.9999))
 model$kseq <- c(3,18)

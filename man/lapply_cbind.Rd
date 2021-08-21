@@ -4,12 +4,14 @@
 \alias{lapply_cbind}
 \title{Helper which does lapply and then cbind}
 \usage{
-lapply_cbind(X, FUN)
+lapply_cbind(X, FUN, ...)
 }
 \arguments{
 \item{X}{object to apply on}
 
 \item{FUN}{function to apply}
+
+\item{...}{passed on to lapply}
 }
 \description{
 Helper which does lapply and then cbind

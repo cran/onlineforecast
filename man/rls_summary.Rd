@@ -4,14 +4,7 @@
 \alias{rls_summary}
 \title{Print summary of an onlineforecast model fitted with RLS}
 \usage{
-rls_summary(
-  object,
-  scoreperiod = NA,
-  scorefun = rmse,
-  usecomplete = TRUE,
-  printit = TRUE,
-  ...
-)
+rls_summary(object, scoreperiod = NA, scorefun = rmse, printit = TRUE, ...)
 }
 \arguments{
 \item{object}{of class \code{rls_fit}, so a fit calculated by \code{\link{rls_fit}}.}
@@ -19,8 +12,6 @@ rls_summary(
 \item{scoreperiod}{logical (or index). If this scoreperiod is given, then it will be used over the one in the fit.}
 
 \item{scorefun}{The score function to be applied on each horizon.}
-
-\item{usecomplete}{Use on the set of observations which is complete on all horizons.}
 
 \item{printit}{Print the result.}
 
