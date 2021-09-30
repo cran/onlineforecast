@@ -1,8 +1,8 @@
 Package: onlineforecast
 Type: Package
 Title: Forecast Modelling for Online Applications
-Version: 0.10.0
-Description: A framework for fitting adaptive forecasting models. Provides a way to use forecasts as input to models, e.g. weather forecasts for energy related forecasting. The models can be fitted recursively and can easily be setup for updating parameters when new data arrives. See the included vignettes, the website <https://onlineforecasting.org> and the paper "Short-term heat load forecasting for single family houses" <doi:10.1016/j.enbuild.2013.04.022>.
+Version: 1.0.0
+Description: A framework for fitting adaptive forecasting models. Provides a way to use forecasts as input to models, e.g. weather forecasts for energy related forecasting. The models can be fitted recursively and can easily be setup for updating parameters when new data arrives. See the included vignettes, the website <https://onlineforecasting.org> and the pre-print paper "onlineforecast: An R package for adaptive and recursive forecasting" <arXiv:2109.12915>.
 License: GPL-3
 Encoding: UTF-8
 LazyData: true
@@ -21,9 +21,9 @@ URL: https://onlineforecasting.org
 BugReports: https://lab.compute.dtu.dk/packages/onlineforecast/-/issues
 Config/testthat/edition: 3
 NeedsCompilation: yes
-Packaged: 2021-08-21 12:06:16 UTC; pbac
+Packaged: 2021-09-30 06:45:11 UTC; pbac
 Author: Peder Bacher [cre],
   Hjorleifur G Bergsteinsson [aut]
 Maintainer: Peder Bacher <pbac@dtu.dk>
 Repository: CRAN
-Date/Publication: 2021-08-21 12:40:02 UTC
+Date/Publication: 2021-09-30 09:50:02 UTC
