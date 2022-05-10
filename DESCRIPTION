@@ -1,7 +1,7 @@
 Package: onlineforecast
 Type: Package
 Title: Forecast Modelling for Online Applications
-Version: 1.0.0
+Version: 1.0.1
 Description: A framework for fitting adaptive forecasting models. Provides a way to use forecasts as input to models, e.g. weather forecasts for energy related forecasting. The models can be fitted recursively and can easily be setup for updating parameters when new data arrives. See the included vignettes, the website <https://onlineforecasting.org> and the pre-print paper "onlineforecast: An R package for adaptive and recursive forecasting" <arXiv:2109.12915>.
 License: GPL-3
 Encoding: UTF-8
@@ -16,14 +16,14 @@ LinkingTo: Rcpp, RcppArmadillo
 Suggests: knitr, rmarkdown, R.rsp, testthat (>= 3.0.0), data.table,
         plotly
 VignetteBuilder: knitr
-RoxygenNote: 7.1.1
+RoxygenNote: 7.1.2
 URL: https://onlineforecasting.org
 BugReports: https://lab.compute.dtu.dk/packages/onlineforecast/-/issues
 Config/testthat/edition: 3
 NeedsCompilation: yes
-Packaged: 2021-09-30 06:45:11 UTC; pbac
+Packaged: 2022-05-09 13:35:01 UTC; pbac
 Author: Peder Bacher [cre],
   Hjorleifur G Bergsteinsson [aut]
 Maintainer: Peder Bacher <pbac@dtu.dk>
 Repository: CRAN
-Date/Publication: 2021-09-30 09:50:02 UTC
+Date/Publication: 2022-05-10 09:30:05 UTC

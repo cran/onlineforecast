@@ -120,13 +120,13 @@ legend("topright", c("Observations",pst("Predictions (",min(model$kseq)," to ",m
 # Evaluate input expressions
 datatr <- model$transform_data(D)
 # See what came out
-summary(datatr)
+summary.default(datatr)
 # In particular for the mu = "one()"
 head(datatr$mu)
 
 
 ## ---- eval=FALSE--------------------------------------------------------------
-## # Set to debug
+## # Set the function to debug (uncomment the line)
 ## #debug(one)
 ## # Run the input transformation now and it will stop in one()
 ## datatr <- model$transform_data(D)

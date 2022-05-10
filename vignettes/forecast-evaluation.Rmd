@@ -89,7 +89,7 @@ knit_hooks$set(chunk = function(x, options) {
 
 ```
 
-[onlineforecasting]: https://onlineforecasting.org/articles/onlineforecasting.pdf
+[onlineforecasting]: https://arxiv.org/abs/2109.12915
 [building heat load forecasting]: https://onlineforecasting.org/examples/building-heat-load-forecasting.html
 [onlineforecasting.org]: https://onlineforecasting.org
 <!--shared-init-end-->
@@ -106,11 +106,9 @@ not explained, then have a look in the two preceding vignettes to find an explan
 ## Load forecasts
 
 First Load the package, setup the model and calculate the forecasts:
-```{r, echo=1:2, purl=1:2}
+```{r}
 # Load the package
 library(onlineforecast)
-#library(devtools)
-#load_all(as.package("../../onlineforecast"))
 ```
 
 Just start by:
