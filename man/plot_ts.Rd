@@ -5,6 +5,8 @@
 \alias{plot_ts.data.list}
 \alias{plot_ts.data.frame}
 \alias{plot_ts.matrix}
+\alias{plot_ts_iseq}
+\alias{plot_ts_series}
 \alias{plot_ts.rls_fit}
 \alias{plotly_ts}
 \title{Time series plotting}
@@ -84,6 +86,26 @@ plot_ts(
   ...
 )
 
+plot_ts_iseq(data, pattern, xnm, namesdata)
+
+plot_ts_series(
+  data,
+  pattern,
+  iplot = 1,
+  ylim = NA,
+  xlab = "",
+  main = "",
+  mainline = -1.2,
+  colormap = NA,
+  legendtext = NA,
+  xat = NA,
+  plotit = TRUE,
+  p = NA,
+  namesdata = NA,
+  xaxis = TRUE,
+  ...
+)
+
 \method{plot_ts}{rls_fit}(
   object,
   patterns = c("^y$|^Yhat$", "^Residuals$", "CumAbsResiduals$", pst("^",
@@ -155,6 +177,26 @@ plotly_ts(
 \item{kseq}{For \code{class(object)=="data.list"} an integer vector, default = NA. Control which forecast horizons to include in the plots. If NA all the horizons will be included.}
 
 \item{namesdata}{For \code{class(object)=="data.frame"} a character vector. Names of columns in object to be searched in, instead of \code{names(object)}.}
+
+\item{data}{The data.frame from where to find columns to plot}
+
+\item{pattern}{The regex pattern}
+
+\item{xnm}{The name of the column}
+
+\item{iplot}{The plot index}
+
+\item{ylim}{ylim in the plot}
+
+\item{main}{main title}
+
+\item{mainline}{line for the main title}
+
+\item{colormap}{the colormap for the lines}
+
+\item{legendtext}{Text for the legend}
+
+\item{xaxis}{Boolean determining to include the xaxis}
 
 \item{fit}{An \code{rls_fit}.}
 }
